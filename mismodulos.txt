@@ -1,7 +1,0 @@
-Programacion
-BBDD
-Lenguaje de marcas
-Sistemas Informaticos
-Ampliacion de sistemas informaticos
-Entornos de desarrollo
-FOL
